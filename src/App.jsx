@@ -1,7 +1,7 @@
 import './App.css';
 
 import ActionForm from './Components/ActionForm'
-import Actionlist from './Components/Actionlist'
+import Actionlist from './Components/ActionList'
 import ActionTracker from './Components/ActionTracker'
 import { useEffect, useState } from 'react'
 
