@@ -1,0 +1,153 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #f5f6fc;
+    color: #263247;
+}
+
+h1 {
+    margin: 30px;
+    color: #1e1b4b;
+    font-size: 32px;
+    font-weight: 700;
+}
+
+#inp, #btns {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 20px 30px;
+    flex-wrap: wrap;
+}
+
+#inp input, #btns select {
+    padding: 12px 15px;
+    border: 1px solid #e0e3ed;
+    border-radius: 9px;
+    background: white;
+    outline: none;
+    transition: 0.3s;
+}
+
+#inp input {
+    width: 40%;
+}
+
+#inp input:focus, #btns select:focus {
+    border-color: #7c3aed;
+    box-shadow: 0 0 0 3px #7c3aed20;
+}
+
+button {
+    padding: 11px 19px;
+    border: none;
+    border-radius: 9px;
+    background: #6d28d9;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #5b21b6;
+    transform: translateY(-2px);
+}
+
+.action-list {
+    margin: 25px 30px;
+    padding: 0;
+    list-style: none;
+}
+
+.action-list li {
+    margin: 14px 0;
+    padding: 18px;
+    background: white;
+    border: 1px solid #e8eaf2;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px #00000008;
+    transition: 0.3s;
+}
+
+.action-list li:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px #00000010;
+}
+
+.action-details {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 15px;
+    flex-wrap: wrap;
+}
+
+.button {
+    margin-left: 10px;
+}
+
+.clear-btn {
+    margin: 20px 30px;
+}
+
+.clear-btn button {
+    background: #dc2626;
+}
+
+.clear-btn button:hover {
+    background: #b91c1c;
+}
+
+.progress-tracker {
+    width: 40%;
+    margin: 25px 30px;
+    padding: 22px;
+    background: white;
+    border: 1px solid #e8eaf2;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px #00000008;
+}
+
+.progress-tracker p {
+    margin-bottom: 14px;
+    font-weight: 600;
+}
+
+.progress-bar {
+    height: 12px;
+    overflow: hidden;
+    background: #e5e7eb;
+    border-radius: 20px;
+}
+
+.progress {
+    height: 100%;
+    background: linear-gradient(90deg, #7c3aed, #2563eb);
+    border-radius: 20px;
+    transition: width 0.5s ease;
+}
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 25px;
+        margin: 20px;
+    }
+
+    #inp input, .progress-tracker {
+        width: 100%;
+    }
+
+    #inp, #btns, .progress-tracker {
+        margin: 15px;
+    }
+
+    .action-list {
+        margin: 15px;
+    }
+}
